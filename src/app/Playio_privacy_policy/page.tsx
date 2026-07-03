@@ -12,7 +12,7 @@ export default function PrivacyPolicyPage() {
         </p>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">Introduction</h2>
+          <h2 className="mb-3 text-2xl font-bold">Introduction</h2>
           <p className="leading-7 text-gray-700">
             Thank you for using <strong>Playio</strong>. Your privacy is
             important to us. This Privacy Policy explains how Playio handles
@@ -21,7 +21,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             About Playio
           </h2>
           <p className="leading-7 text-gray-700">
@@ -32,7 +32,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Information We Collect
           </h2>
 
@@ -50,7 +50,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Storage Permission
           </h2>
 
@@ -62,7 +62,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Offline Functionality
           </h2>
 
@@ -73,7 +73,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Data Sharing
           </h2>
 
@@ -85,7 +85,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Children's Privacy
           </h2>
 
@@ -96,7 +96,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Changes to This Privacy Policy
           </h2>
 
@@ -107,7 +107,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section>
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Contact Us
           </h2>
 

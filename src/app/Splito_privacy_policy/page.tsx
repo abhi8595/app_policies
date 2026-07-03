@@ -13,7 +13,7 @@ export default function PrivacyPolicyPage() {
         </p>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Introduction
           </h2>
           <p className="leading-7 text-gray-700">
@@ -24,7 +24,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Information We Collect
           </h2>
           <p className="leading-7 text-gray-700">
@@ -45,7 +45,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Offline Functionality
           </h2>
 
@@ -56,7 +56,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Data Storage
           </h2>
 
@@ -68,7 +68,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Data Sharing
           </h2>
 
@@ -80,7 +80,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Permissions
           </h2>
 
@@ -92,7 +92,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Children's Privacy
           </h2>
 
@@ -103,7 +103,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Changes to This Privacy Policy
           </h2>
 
@@ -114,7 +114,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section>
-          <h2 className="mb-3 text-2xl font-semibold">
+          <h2 className="mb-3 text-2xl font-bold">
             Contact Us
           </h2>
 
